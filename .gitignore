@@ -1,0 +1,12 @@
+/target
+*.bak
+*.synced.*
+*.tmp
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.webm
+*.wav
+.agents/
+AGENTS.md

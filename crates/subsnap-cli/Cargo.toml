@@ -1,0 +1,20 @@
+[package]
+name = "subsnap-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Command-line interface for subsnap (subsnap binary)"
+
+[[bin]]
+name = "subsnap"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+subsnap-core = { path = "../subsnap-core" }
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

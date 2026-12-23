@@ -1,0 +1,13 @@
+[package]
+name = "subsnap-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Core contracts for subsnap: lossless byte-span subtitle patching, streaming audio/VAD traits, alignment models, and reports"
+
+[dependencies]
+rustfft.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

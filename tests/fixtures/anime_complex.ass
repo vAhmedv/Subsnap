@@ -1,0 +1,36 @@
+[Script Info]
+; subsnap Faz 1 test fixture
+Title: Karmaşık Anime Sahnesi
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+
+[Aegisub Project Garbage]
+Last Style Storage: Default
+Video File: anime_ep01.mkv
+Video Zoom Percent: 0.625000
+[Audio File]
+Audio Filename: anime_ep01.mka
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+Style: Sign,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,2,0,8,10,10,10,1
+Style: OP_Romaji,Arial,22,&H00FFFFFF,&H0000FFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+Style: Default_People,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+
+[Fonts]
+ZGFzc2FkZGFkZHNhZGFkZHNhZHNhZGFkZHNhZGFkZA==
+c2FkZGFkZHNhZGFkZHNhZGFkZHNhZGFkZHNhZA==
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:04.00,Default,,0,0,0,,Merhaba, dünya, bu bir testtir
+Comment: 0,0:00:01.50,0:00:03.50,Default,,0,0,0,,Bu yorum satırı asla taşınmamalı
+Dialogue: 0,0:00:05.00,0:00:07.00,Default,,0,0,0,,{\pos(320,120)}Konumlandırılmış tabela yazısı
+Dialogue: 0,0:00:08.00,0:00:09.50,Default,,0,0,0,,{\move(100,100,500,100)}Hareketli tabela yazısı
+Dialogue: 0,0:00:10.00,0:00:12.00,Default,,0,0,0,,{\p1}m 0 0 l 100 100{\p0}
+Dialogue: 0,0:00:13.00,0:00:15.00,Default,,0,0,0,,{\an8}Üstte konuşan kişi (gerçek diyalog)
+Dialogue: 0,0:00:16.00,0:00:19.00,OP_Romaji,,0,0,0,Karaoke,{\k50}Romaji şarkı sözü
+Dialogue: 0,0:00:20.00,0:00:22.00,Default_People,,0,0,0,,İnsanlar konuşuyor, bu da diyalogdur
